@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omkar Kadlag — Frontend Developer</title>
+  <meta name="description" content="Omkar Kadlag — Frontend Developer from Pune. B.E. Computer Engineering graduate with experience at Cognizant and Hapilipi Tech. Skilled in HTML, CSS, JavaScript, Bootstrap, C#, and cloud technologies." />
+  <meta property="og:title" content="Omkar Kadlag — Frontend Developer" />
+  <meta property="og:description" content="Frontend Developer from Pune. Open to web dev and digital roles." />
+  <meta property="og:type" content="website" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts: Poppins + Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       CURSOR glow (desktop only)
+  ══════════════════════════════════════════ -->
+  <div id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+        <span class="brand-logo">OK<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+        <span class="toggler-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <!-- Work nav link hidden until projects section is ready -->
+          <!-- <li class="nav-item"><a class="nav-link" href="#work">Work</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-hire-btn" href="#" id="emailNavBtn">
+              <i class="fa-solid fa-paper-plane me-2"></i>Hire Me
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════════ -->
+  <section id="hero">
+    <!-- Animated canvas background -->
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <!-- Glowing orbs -->
+    <div class="orb orb-blue" aria-hidden="true"></div>
+    <div class="orb orb-indigo" aria-hidden="true"></div>
+
+    <div class="container hero-container">
+      <div class="row align-items-center min-vh-100">
+
+        <!-- Left: text -->
+        <div class="col-lg-6 hero-text" data-reveal>
+          <div class="hero-status">
+            <span class="status-dot"></span>
+            Open to frontend &amp; digital roles
+          </div>
+
+          <h1 class="hero-heading">
+            Building digital<br />
+            experiences that<br />
+            <span class="gradient-text">actually work.</span>
+          </h1>
+
+          <p class="hero-sub">
+            I'm <strong>Omkar Kadlag</strong> — a Frontend Developer &amp; Tech Enthusiast
+            from Pune. I craft fast, responsive, and visually polished web interfaces
+            for companies that care about quality.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#work" class="cta-primary">
+              View My Work
+              <span class="cta-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+            <a href="#contact" class="cta-ghost">Let's Talk</a>
+          </div>
+
+          <!-- Micro-stats row -->
+          <div class="hero-stats">
+            <div class="hstat">
+              <span class="hstat-n">3+</span>
+              <span class="hstat-l">Years of study & work</span>
+            </div>
+            <div class="hstat-sep"></div>
+            <div class="hstat">
+              <span class="hstat-n">2</span>
+              <span class="hstat-l">Research publications</span>
+            </div>
+            <div class="hstat-sep"></div>
+            <div class="hstat">
+              <span class="hstat-n">2</span>
+              <span class="hstat-l">Cloud certifications</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: visual card -->
+        <div class="col-lg-6 d-none d-lg-flex justify-content-center" data-reveal data-delay="200">
+          <div class="hero-visual">
+            <!-- Code window mock -->
+            <div class="code-window">
+              <div class="cw-bar">
+                <span class="cw-dot r"></span>
+                <span class="cw-dot y"></span>
+                <span class="cw-dot g"></span>
+                <span class="cw-title">portfolio.js</span>
+              </div>
+              <div class="cw-body">
+                <div class="code-line"><span class="ck">const</span> <span class="cv">developer</span> <span class="co">=</span> <span class="cs">{</span></div>
+                <div class="code-line pl"><span class="ca">name</span><span class="co">:</span> <span class="cstr">"Omkar Kadlag"</span><span class="co">,</span></div>
+                <div class="code-line pl"><span class="ca">role</span><span class="co">:</span> <span class="cstr">"Frontend Developer"</span><span class="co">,</span></div>
+                <div class="code-line pl"><span class="ca">focus</span><span class="co">:</span> <span class="cs">[</span><span class="cstr">"Web Dev"</span><span class="co">,</span> <span class="cstr">"UI"</span><span class="co">,</span> <span class="cstr">"Digital"</span><span class="cs">]</span><span class="co">,</span></div>
+                <div class="code-line pl"><span class="ca">location</span><span class="co">:</span> <span class="cstr">"Pune, India"</span><span class="co">,</span></div>
+                <div class="code-line pl"><span class="ca">available</span><span class="co">:</span> <span class="cb">true</span></div>
+                <div class="code-line"><span class="cs">};</span></div>
+                <div class="code-line mt-2"><span class="ck">function</span> <span class="cf">buildSomethingGreat</span><span class="cs">()</span> <span class="cs">{</span></div>
+                <div class="code-line pl"><span class="ck">return</span> developer<span class="co">.</span><span class="cf">passion</span> <span class="co">+</span></div>
+                <div class="code-line pl2"><span class="cf">cleanCode</span> <span class="co">+</span> <span class="cf">greatUX</span><span class="cs">;</span></div>
+                <div class="code-line"><span class="cs">}</span></div>
+                <div class="code-cursor"></div>
+              </div>
+            </div>
+
+            <!-- Floating skill badges -->
+            <div class="float-badge fb-1"><i class="fa-solid fa-code"></i> Frontend Dev</div>
+            <div class="float-badge fb-2"><i class="fa-solid fa-mobile-screen"></i> Responsive Design</div>
+            <div class="float-badge fb-3"><i class="fa-solid fa-wand-magic-sparkles"></i> UI Focused</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom fade -->
+    <div class="hero-fade-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ABOUT SECTION
+  ══════════════════════════════════════════ -->
+  <section id="about" class="section-pad">
+    <div class="container">
+
+      <div class="row g-5 align-items-center">
+        <!-- Left: visual -->
+        <div class="col-lg-5" data-reveal>
+          <div class="about-visual">
+            <div class="av-card">
+              <div class="av-avatar">
+                <i class="fa-solid fa-user"></i>
+              </div>
+              <div class="av-name">Omkar Kadlag</div>
+              <div class="av-title">Frontend Developer</div>
+              <div class="av-divider"></div>
+              <div class="av-facts">
+                <div class="av-fact">
+                  <i class="fa-solid fa-location-dot"></i> Pune, Maharashtra
+                </div>
+                <div class="av-fact">
+                  <i class="fa-solid fa-graduation-cap"></i> B.E. Computer Engineering
+                </div>
+                <div class="av-fact">
+                  <i class="fa-solid fa-flask"></i> Honours: AI &amp; ML
+                </div>
+                <div class="av-fact">
+                  <i class="fa-solid fa-certificate"></i> AWS &amp; Google Cloud Certified
+                </div>
+                <div class="av-fact">
+                  <i class="fa-solid fa-briefcase"></i> Open to opportunities
+                </div>
+              </div>
+            </div>
+            <!-- Decorative glow behind card -->
+            <div class="av-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Right: text -->
+        <div class="col-lg-7" data-reveal data-delay="150">
+          <div class="section-eyebrow">About Me</div>
+          <h2 class="section-heading">
+            I turn ideas into<br />clean, functional code.
+          </h2>
+          <p class="body-text mt-4">
+            I'm a Computer Engineering graduate from <strong>Savitribai Phule Pune University</strong>,
+            with an Honours specialisation in <strong>Artificial Intelligence &amp; Machine Learning</strong>.
+            My professional experience spans enterprise application development at
+            <strong>Cognizant Technology Solutions</strong> and frontend engineering at
+            <strong>Hapilipi Tech</strong>.
+          </p>
+          <p class="body-text">
+            Outside of employment, I've been actively building — scripting automation tools using
+            Lua and Node.js, working with Jira for project tracking, and on independent technical projects.
+            I also have two published research papers in Machine Learning and Biomedical Data Analysis,
+            reflecting a habit of going deep on problems that interest me.
+          </p>
+          <p class="body-text">
+            I hold certifications in <strong>AWS Cloud Practitioner</strong> and
+            <strong>Google Cloud (Core Infrastructure &amp; Compute Engine)</strong>, and have
+            practical experience with C#, ASP.NET, SQL, and IT troubleshooting in enterprise environments.
+            I'm now focused on frontend and web-facing roles where I can grow fast and do meaningful work.
+          </p>
+
+          <div class="about-pills mt-4">
+            <span><i class="fa-solid fa-check"></i> Responsive Design</span>
+            <span><i class="fa-solid fa-check"></i> Clean Code</span>
+            <span><i class="fa-solid fa-check"></i> ML Research</span>
+            <span><i class="fa-solid fa-check"></i> Cloud Certified</span>
+            <span><i class="fa-solid fa-check"></i> Scripting &amp; Automation</span>
+            <span><i class="fa-solid fa-check"></i> Technical Troubleshooting</span>
+          </div>
+
+          <a href="#contact" class="cta-primary mt-5 d-inline-flex">
+            Get In Touch <span class="cta-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SKILLS SECTION
+  ══════════════════════════════════════════ -->
+  <section id="skills" class="section-pad skills-bg">
+    <div class="container">
+
+      <div class="text-center mb-5" data-reveal>
+        <div class="section-eyebrow mx-auto">Skills &amp; Technologies</div>
+        <h2 class="section-heading">What I bring to the table</h2>
+        <p class="section-caption">
+          A hands-on toolkit built through internships, personal projects, and continuous learning.
+        </p>
+      </div>
+
+      <!-- Two-column skill categories -->
+      <div class="row g-4">
+
+        <!-- Frontend -->
+        <div class="col-lg-6" data-reveal>
+          <div class="skill-category-card">
+            <div class="scc-header">
+              <div class="scc-icon"><i class="fa-solid fa-code"></i></div>
+              <div>
+                <div class="scc-title">Frontend Development</div>
+                <div class="scc-sub">Core technical skills</div>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-html5 skill-ico"></i>
+                  <span>HTML5</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="93"></div>
+                </div>
+                <span class="skill-pct">93%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-css3-alt skill-ico"></i>
+                  <span>CSS3</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="89"></div>
+                </div>
+                <span class="skill-pct">89%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-js skill-ico"></i>
+                  <span>JavaScript</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="82"></div>
+                </div>
+                <span class="skill-pct">82%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-bootstrap skill-ico"></i>
+                  <span>Bootstrap 5</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="87"></div>
+                </div>
+                <span class="skill-pct">87%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-solid fa-mobile-screen skill-ico"></i>
+                  <span>Responsive Design</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="91"></div>
+                </div>
+                <span class="skill-pct">91%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-solid fa-pencil-ruler skill-ico"></i>
+                  <span>UI/UX Awareness</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="80"></div>
+                </div>
+                <span class="skill-pct">78%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical & Backend -->
+        <div class="col-lg-6" data-reveal data-delay="100">
+          <div class="skill-category-card">
+            <div class="scc-header">
+              <div class="scc-icon"><i class="fa-solid fa-terminal"></i></div>
+              <div>
+                <div class="scc-title">Technical &amp; Backend</div>
+                <div class="scc-sub">Languages, tools &amp; platforms</div>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-solid fa-hashtag skill-ico"></i>
+                  <span>C# &amp; ASP.NET</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="72"></div>
+                </div>
+                <span class="skill-pct">72%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-solid fa-database skill-ico"></i>
+                  <span>SQL</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="70"></div>
+                </div>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-node-js skill-ico"></i>
+                  <span>Node.js</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="65"></div>
+                </div>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-aws skill-ico"></i>
+                  <span>AWS &amp; Google Cloud</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="72"></div>
+                </div>
+                <span class="skill-pct">72%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-brands fa-git-alt skill-ico"></i>
+                  <span>Git &amp; GitHub</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="80"></div>
+                </div>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-meta">
+                  <i class="fa-solid fa-brands fa-jira skill-ico"></i>
+                  <span>Jira</span>
+                </div>
+                <div class="skill-bar-wrap">
+                  <div class="skill-bar-fill" data-w="75"></div>
+                </div>
+                <span class="skill-pct">75%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tag cloud of all skills -->
+      <div class="skill-tag-cloud mt-5" data-reveal>
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+        <span>Responsive Design</span><span>C#</span><span>ASP.NET</span><span>SQL</span>
+        <span>Node.js</span><span>Git</span><span>Lua</span><span>Jira</span>
+        <span>AWS Certified</span><span>Google Cloud</span><span>IT Troubleshooting</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       EXPERIENCE SECTION
+  ══════════════════════════════════════════ -->
+  <section id="experience" class="section-pad">
+    <div class="container">
+
+      <div class="section-eyebrow" data-reveal>Career</div>
+      <h2 class="section-heading" data-reveal>Where I've worked &amp; built</h2>
+
+      <div class="exp-grid mt-5">
+
+        <!-- Cognizant -->
+        <div class="exp-card" data-reveal>
+          <div class="exp-card-left">
+            <div class="exp-logo"><i class="fa-solid fa-building"></i></div>
+            <div class="exp-line"></div>
+          </div>
+          <div class="exp-card-body">
+            <div class="exp-top">
+              <div>
+                <div class="exp-company">Cognizant Technology Solutions</div>
+                <div class="exp-role">Programmer Analyst Trainee &mdash; Bengaluru, KA</div>
+              </div>
+              <div class="exp-period">Dec 2023 – Dec 2024</div>
+            </div>
+            <p class="exp-desc">
+              Worked in an enterprise IT environment supporting application development and system
+              stability. Involved in the full development cycle — from building and testing application
+              components to resolving live technical issues and producing structured documentation.
+            </p>
+            <ul class="exp-bullets">
+              <li>Developed, tested, and debugged application components in a cross-functional team</li>
+              <li>Resolved technical issues to maintain reliable system performance across environments</li>
+              <li>Collaborated with teams to analyse system behaviour and implement targeted improvements</li>
+              <li>Prepared technical documentation and followed structured escalation processes</li>
+            </ul>
+            <div class="exp-tags">
+              <span>C#</span><span>.NET</span><span>SQL</span><span>IT Support</span><span>Documentation</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hapilipi Tech -->
+        <div class="exp-card" data-reveal data-delay="100">
+          <div class="exp-card-left">
+            <div class="exp-logo"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="exp-line"></div>
+          </div>
+          <div class="exp-card-body">
+            <div class="exp-top">
+              <div>
+                <div class="exp-company">Hapilipi Tech Private Limited</div>
+                <div class="exp-role">Frontend Developer Intern &mdash; Bengaluru, KA</div>
+              </div>
+              <div class="exp-period">Dec 2021 – Jan 2022</div>
+            </div>
+            <p class="exp-desc">
+              Designed and developed responsive front-end interfaces during a focused internship.
+              Worked with the team on frontend–backend integration and interface testing across browsers and devices.
+            </p>
+            <ul class="exp-bullets">
+              <li>Built responsive interfaces using HTML, CSS, JavaScript, and Bootstrap</li>
+              <li>Collaborated on frontend and backend integration points</li>
+              <li>Tested and debugged user interfaces for compatibility and performance</li>
+            </ul>
+            <div class="exp-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Independent Technical Projects -->
+        <div class="exp-card" data-reveal data-delay="200">
+          <div class="exp-card-left">
+            <div class="exp-logo"><i class="fa-solid fa-terminal"></i></div>
+          </div>
+          <div class="exp-card-body">
+            <div class="exp-top">
+              <div>
+                <div class="exp-company">Independent Technical Projects</div>
+                <div class="exp-role">Systems, Scripting &amp; Tooling &mdash; Pune, MH</div>
+              </div>
+              <div class="exp-period">Dec 2024 – Present</div>
+            </div>
+            <p class="exp-desc">
+              Pursuing self-directed technical work across scripting, automation, and creative tooling —
+              deepening practical skills in areas not covered by formal employment.
+            </p>
+            <ul class="exp-bullets">
+              <li>Scripting and automation logic using Lua — debugging real-time issues and system behaviour</li>
+              <li>Built small-scale technical tools using Node.js</li>
+              <li>Worked with Jira for task tracking, bug reporting, and sprint management within team workflows</li>
+              <li>Improving understanding of software logic, debugging, and scripting methodologies</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Lua</span><span>Node.js</span><span>Jira</span><span>Scripting</span><span>Automation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FEATURED WORK (Projects)
+  ══════════════════════════════════════════ -->
+  <!-- ══════════════════════════════════════════
+       PROJECTS — Hidden until ready. To show a project:
+       1. Find the project card you want below
+       2. Remove the  style="display:none"  from that col div
+       To show the whole section, remove style="display:none" from the <section> tag.
+  ══════════════════════════════════════════ -->
+  <section id="work" class="section-pad skills-bg" style="display:none">
+    <div class="container">
+
+      <div class="text-center mb-5" data-reveal>
+        <div class="section-eyebrow mx-auto">Featured Work</div>
+        <h2 class="section-heading">Projects I've built</h2>
+        <p class="section-caption">
+          A curated set of frontend projects demonstrating range, quality, and creative problem-solving.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-md-6 col-xl-4" data-reveal>
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#0d1b3e;--thumb-b:#1a3a7e;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-user-circle"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-eye"></i> Live Preview</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="wc-link wc-link-outline">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JS</span></div>
+              <h3 class="wc-title">Personal Portfolio Website</h3>
+              <p class="wc-desc">
+                A responsive, dark-themed developer portfolio featuring smooth scroll animations,
+                custom CSS effects, and a structured showcase of skills and experience.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> Frontend</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-xl-4" data-reveal data-delay="80">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#071e2b;--thumb-b:#0e5a7e;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-globe"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-eye"></i> Live Preview</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="wc-link wc-link-outline">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <h3 class="wc-title">Business Landing Page</h3>
+              <p class="wc-desc">
+                A conversion-optimised landing page for a digital agency concept — hero,
+                services grid, testimonial carousel, and animated CTA sections.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> UI Design</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-xl-4" data-reveal data-delay="160">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#0d1f0d;--thumb-b:#0f5c2e;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-eye"></i> Live Preview</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="wc-link wc-link-outline">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>Bootstrap</span><span>JavaScript</span><span>CSS</span></div>
+              <h3 class="wc-title">Dashboard UI Concept</h3>
+              <p class="wc-desc">
+                A responsive admin dashboard with sidebar navigation, stat cards, and interactive
+                data table — built from scratch without any dashboard framework.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> Dashboard</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-md-6 col-xl-4" data-reveal data-delay="80">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#1d0d2b;--thumb-b:#5b1f8a;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-paint-brush"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-eye"></i> Live Preview</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="wc-link wc-link-outline">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+              <h3 class="wc-title">Creative Agency Homepage</h3>
+              <p class="wc-desc">
+                A visually striking homepage for a fictional creative agency — bold typography,
+                grid-breaking layout, custom hover effects, and minimal colour palette.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> UI Design</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-md-6 col-xl-4" data-reveal data-delay="160">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#1a1000;--thumb-b:#7a4500;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-eye"></i> Live Preview</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="wc-link wc-link-outline">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Bootstrap</span></div>
+              <h3 class="wc-title">Responsive Web Interface</h3>
+              <p class="wc-desc">
+                A mobile-first web interface designed from a wireframe — optimised for all breakpoints
+                with fluid layouts, accessible markup, and smooth transitions.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> Frontend</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Discord Bot -->
+        <div class="col-md-6 col-xl-4" data-reveal data-delay="240">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#0d1629;--thumb-b:#0a3060;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-robot"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="wc-link wc-link-outline">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>JavaScript</span><span>Node.js</span><span>Lua</span></div>
+              <h3 class="wc-title">Scripting &amp; Automation Tooling</h3>
+              <p class="wc-desc">
+                Small-scale technical tools built using Node.js and Lua — covering automation logic,
+                scripting workflows, and debugging real-time system behaviour.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> Automation</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════
+             RESEARCH / ML PROJECTS — hidden individually.
+             To show one: remove style="display:none" from its col div.
+        ═══════════════════════════════════════════ -->
+
+        <!-- Research Project 1: Sentiment Analysis -->
+        <div class="col-md-6 col-xl-4" style="display:none">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#0d1f2d;--thumb-b:#0a4a6e;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-brain"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-file-lines"></i> Read Paper</a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>Machine Learning</span><span>Python</span><span>NLP</span></div>
+              <h3 class="wc-title">Sentiment Analysis Using ML</h3>
+              <p class="wc-desc">
+                Published in IRJET (Feb 2020). Classified political vs non-political social media content
+                using ML — keyword extraction, data classification, admin moderation, and sentiment graph generation.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> Research · IRJET 2020</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Research Project 2: Drug-Drug Interaction -->
+        <div class="col-md-6 col-xl-4" style="display:none">
+          <div class="work-card">
+            <div class="wc-thumbnail" style="--thumb-a:#0d1a2b;--thumb-b:#1a3a5c;">
+              <div class="wc-thumb-icon"><i class="fa-solid fa-dna"></i></div>
+              <div class="wc-thumb-overlay">
+                <a href="#" class="wc-link"><i class="fa-solid fa-file-lines"></i> Read Paper</a>
+              </div>
+            </div>
+            <div class="wc-body">
+              <div class="wc-tags"><span>ML</span><span>Biomedical</span><span>Knowledge Graph</span></div>
+              <h3 class="wc-title">Drug-Drug Interaction Prediction</h3>
+              <p class="wc-desc">
+                Published in IJIRSET (May 2023). Predicted adverse drug interactions using biomedical
+                knowledge graph embedding, capsule networks, similarity analysis, and supervised learning.
+              </p>
+              <div class="wc-footer">
+                <span class="wc-type"><i class="fa-solid fa-circle-dot"></i> Research · IJIRSET 2023</span>
+                <a href="#" class="wc-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5" data-reveal>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="cta-ghost">
+          <i class="fa-brands fa-github me-2"></i>See all projects on GitHub
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CONTACT SECTION
+  ══════════════════════════════════════════ -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+
+      <!-- Centered heading -->
+      <div class="text-center mb-5" data-reveal>
+        <div class="section-eyebrow mx-auto">Contact</div>
+        <h2 class="section-heading">Ready to build<br />something great?</h2>
+        <p class="section-caption">
+          I'm open to frontend developer and digital roles.<br />
+          Reach out through any of the channels below.
+        </p>
+      </div>
+
+      <!-- Centered contact cards -->
+      <div class="contact-centered" data-reveal data-delay="100">
+        <a href="#" id="emailNavBtn" class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="ci-label">Email</div>
+            <div class="ci-val" id="emailDisplay">—</div>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/omkar-kadlag-6b45b221b" target="_blank" rel="noopener noreferrer" class="ci-item">
+          <div class="ci-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div>
+            <div class="ci-label">LinkedIn</div>
+            <div class="ci-val">omkar-kadlag-6b45b221b</div>
+          </div>
+        </a>
+        <a href="https://github.com/omkar-kdg" target="_blank" rel="noopener noreferrer" class="ci-item">
+          <div class="ci-icon"><i class="fa-brands fa-github"></i></div>
+          <div>
+            <div class="ci-label">GitHub</div>
+            <div class="ci-val">github.com/omkar-kdg</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand">OK<span class="brand-dot">.</span></div>
+          <div class="footer-copy">© 2024 Omkar Kadlag. All rights reserved.</div>
+        </div>
+        <div class="footer-socials">
+          <a href="#" id="emailNavBtn" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://linkedin.com/in/omkar-kadlag-6b45b221b" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/omkar-kdg" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
